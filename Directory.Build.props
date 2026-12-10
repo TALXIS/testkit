@@ -6,8 +6,8 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
     <Copyright>Copyright © 2025</Copyright>
-    <PackageProjectUrl>https://github.com/TALXIS/tools-testkit-ui</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/TALXIS/tools-testkit-ui</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/TALXIS/testkit</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/TALXIS/testkit</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>package-icon.png</PackageIcon>
